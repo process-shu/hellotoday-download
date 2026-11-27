@@ -1,0 +1,7 @@
+{
+  "versionCode": 3,
+  "versionName": "0.3",
+  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/staff-demo-20261127/HelloToday-Staff-staging-20261127.apk",
+  "notesZh": "底部导航选中项橙色高亮；选商品时数量默认 1；点数量框自动全选，直接输入即可替换。",
+  "notesEn": "Selected tab is highlighted in orange; quantity starts at 1; tapping the quantity selects it so typing replaces it."
+}
