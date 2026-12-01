@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/staff-demo-20261201b/HelloToday-Staff-staging-0.5.apk",
-  "notesZh": "适配优博讯 PDA 扫描头（扫描设置里选“广播”）；扫到轻震、扫不到连震两下；数量面板开着时再扫同一件 +1；开单时屏幕常亮。",
-  "notesEn": "Supports Urovo PDA scanners (set output to Broadcast); vibration tells hit or miss; rescan the same item to add 1; screen stays on while ordering."
+  "versionCode": 7,
+  "versionName": "0.7",
+  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/staff-demo-20261201d/HelloToday-Staff-staging-0.7.apk",
+  "notesZh": "支持安卓 7 的 PDA；“我的”里可选手机摄像头或 PDA 扫描头。PDA 模式扫一下直接加 1 件，不用再点搜索框；库存明细去掉重复行。",
+  "notesEn": "Runs on Android 7 PDAs; choose phone camera or PDA scanner in Me. In PDA mode each scan adds 1 directly; duplicate stock rows are merged."
 }
