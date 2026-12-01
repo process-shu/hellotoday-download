@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/staff-demo-20261201d/HelloToday-Staff-staging-0.7.apk",
-  "notesZh": "支持安卓 7 的 PDA；“我的”里可选手机摄像头或 PDA 扫描头。PDA 模式扫一下直接加 1 件，不用再点搜索框；库存明细去掉重复行。",
-  "notesEn": "Runs on Android 7 PDAs; choose phone camera or PDA scanner in Me. In PDA mode each scan adds 1 directly; duplicate stock rows are merged."
+  "versionCode": 8,
+  "versionName": "0.8",
+  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/staff-demo-20261201e/HelloToday-Staff-staging-0.8.apk",
+  "notesZh": "PDA 开单页改版：显示本单商品、最近扫的在最上；扫码从底部弹出数量面板，再扫同一件 +1，扫下一件自动加入当前这件。图片打不开时显示原因。",
+  "notesEn": "PDA order screen: shows this order's items with the latest scan on top; scanning opens a bottom quantity panel, rescanning adds 1 and the next scan adds the current item. Image errors now show the reason."
 }
