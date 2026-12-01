@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/staff-demo-20261127/HelloToday-Staff-staging-20261127.apk",
-  "notesZh": "底部导航选中项橙色高亮；选商品时数量默认 1；点数量框自动全选，直接输入即可替换。",
-  "notesEn": "Selected tab is highlighted in orange; quantity starts at 1; tapping the quantity selects it so typing replaces it."
+  "versionCode": 4,
+  "versionName": "0.4",
+  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/staff-demo-20261201/HelloToday-Staff-staging-20261201.apk",
+  "notesZh": "登录页自动填上次的账号；登录后可让手机的密码管理器保存密码，下次点一下即可填入。",
+  "notesEn": "The login page remembers your account; after logging in your phone's password manager can save the password for one-tap sign-in."
 }
