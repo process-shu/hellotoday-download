@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11",
-  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/staff-demo-20261202b/HelloToday-Staff-staging-0.11.apk",
-  "notesZh": "新增“仅扫码”开关；一码多商品时可选择；本单商品带图，图片完整显示；按屏幕大小自适应；可一键清空。",
-  "notesEn": "Scan-only switch; pick when a barcode matches several products; images in the order list shown in full; layout adapts to screen size; one-tap clear."
+  "versionCode": 13,
+  "versionName": "0.13",
+  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/staff-demo-20261202c/HelloToday-Staff-staging-0.13.apk",
+  "notesZh": "开单页分为“全部商品 / 已选商品”两个标签页；没有箱规的商品也有快捷数量；已选商品左滑删除、可撤销。",
+  "notesEn": "Order screen now has All products / Selected tabs; quick quantities for products without a carton size; swipe left to delete with undo."
 }
