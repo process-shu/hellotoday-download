@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/staff-demo-20261201f/HelloToday-Staff-staging-0.9.apk",
-  "notesZh": "PDA 数量面板移到页面上方，本单商品在下方可见；点了搜索框也能连续扫码。",
-  "notesEn": "PDA quantity panel moved to the top with the order items visible below; scanning keeps working when the search box is focused."
+  "versionCode": 10,
+  "versionName": "0.10",
+  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/staff-demo-20261202/HelloToday-Staff-staging-0.10.apk",
+  "notesZh": "修复 PDA 上图片打不开；扫码不再循环、不会提前查询半截条码、重复扫码只算一次；数量面板更紧凑。",
+  "notesEn": "Fixes images not loading on PDAs; scanning no longer loops, waits for complete barcodes and ignores duplicates; more compact quantity panel."
 }
