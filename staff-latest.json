@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "0.13",
-  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/staff-demo-20261202c/HelloToday-Staff-staging-0.13.apk",
-  "notesZh": "开单页分为“全部商品 / 已选商品”两个标签页；没有箱规的商品也有快捷数量；已选商品左滑删除、可撤销。",
-  "notesEn": "Order screen now has All products / Selected tabs; quick quantities for products without a carton size; swipe left to delete with undo."
+  "versionCode": 14,
+  "versionName": "0.14",
+  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/staff-demo-20261204/HelloToday-Staff-staging-0.14.apk",
+  "notesZh": "可在「我的」选择要查看库存的仓库；开单时点“其他仓库库存 · 商品详情”查看商品参数和各仓库可用量。",
+  "notesEn": "Choose stock warehouses in Me; tap \"Other warehouses · details\" while ordering to see product details and available stock by warehouse."
 }
