@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.14",
-  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/staff-demo-20261204/HelloToday-Staff-staging-0.14.apk",
-  "notesZh": "可在「我的」选择要查看库存的仓库；开单时点“其他仓库库存 · 商品详情”查看商品参数和各仓库可用量。",
-  "notesEn": "Choose stock warehouses in Me; tap \"Other warehouses · details\" while ordering to see product details and available stock by warehouse."
+  "versionCode": 16,
+  "versionName": "0.16",
+  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/staff-demo-20261205/HelloToday-Staff-staging-0.16.apk",
+  "notesZh": "商品详情改为全屏页，库存分块更清楚；最近订单和待办清单可按“全部 / 保存中 / 需处理”筛选，待办清单可搜索订单。",
+  "notesEn": "Full-screen product details with clearer stock sections; filter orders by All / Saving / Needs action, and search orders in the to-do list."
 }
