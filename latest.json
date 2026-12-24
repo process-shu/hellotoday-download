@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/demo-20261120c/HelloToday-demo-20261120c.apk",
-  "notesZh": "点“+”加购时改为平滑动画：图片收起、文字左移、数量面板从右侧展开。",
-  "notesEn": "Smoother quick add: the image collapses, text slides left and the quantity panel expands from the right."
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/demo-20261224/HelloToday-demo-20261224.apk",
+  "notesZh": "全新目录册风格界面；分类页改为顶部标签加分类图片；订单移到“我的”；分类图片打开更快；网络不好时，加购失败会明确提示并可重试。",
+  "notesEn": "New catalogue-style look; category page with top tabs and category pictures; orders moved to Me; category pictures appear faster; on a poor connection, failed purchase list changes are now reported and can be retried."
 }
