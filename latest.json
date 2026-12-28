@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/demo-20261224/HelloToday-demo-20261224.apk",
-  "notesZh": "全新目录册风格界面；分类页改为顶部标签加分类图片；订单移到“我的”；分类图片打开更快；网络不好时，加购失败会明确提示并可重试。",
-  "notesEn": "New catalogue-style look; category page with top tabs and category pictures; orders moved to Me; category pictures appear faster; on a poor connection, failed purchase list changes are now reported and can be retried."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/process-shu/hellotoday-download/releases/download/demo-20261228/HelloToday-demo-20261228.apk",
+  "notesZh": "首页“新品、特价、常购”在页内切换，不再跳转；首页分类区重新排版，花灯图片可左右滑动；分类页的下级分组改为图片加名字；登录提示改为半透明；“我的”页更简洁。",
+  "notesEn": "New, Offers and Buy again now switch inside the home page; refreshed home category area with a swipeable lead picture; sub-groups on the category page show pictures; translucent login bar; simpler Me page."
 }
